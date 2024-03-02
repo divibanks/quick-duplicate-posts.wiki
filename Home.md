@@ -1,1 +1,33 @@
-Welcome to the quick-duplicate-posts wiki!
+# Quick Duplicate Posts - Simplify Content Duplication in WordPress
+
+Welcome to Quick Duplicate Posts, your go-to solution for effortlessly duplicating posts, pages, products, and custom posts with just one click! Streamline your content creation process and save time with our intuitive plugin designed for WordPress users of all levels.
+
+## Key Features:
+
+- **One-Click Duplication:** Duplicate posts, pages, and products seamlessly with a single click.
+- **Supports Custom Post Types:** Flexibility for various content structures, including custom post types.
+- **Draft Creation:** Duplicated content is automatically saved as a draft, allowing you to review and edit before publishing.
+- **Metadata Duplication:** Preserve post metadata, including custom fields and featured images.
+- **User-Friendly Interface:** Easily accessible "Quick Duplicate" link placed next to the "View" link for a hassle-free experience.
+
+## Get Started:
+
+1. **Installation:** Download, install, and activate the plugin in seconds.
+2. **Click and Duplicate:** Find the "Duplicate" link next to the "View" link for each post, page, or product.
+3. **Review and Edit:** Duplicated content is saved as a draft, allowing you to review and make any necessary edits before publishing.
+
+## Support:
+
+For assistance, visit our [Support Forum](https://github.com/wpcorner/quick-duplicate-posts/issues) where our dedicated support team is ready to help you with any questions or concerns.
+
+## Documentation:
+
+Explore our comprehensive [Documentation](https://github.com/wpcorner/quick-duplicate-posts/wiki/Documentation) for in-depth guidance on installing, configuring, and using the key features of the plugin.
+
+## Donation:
+
+If you find Quick Duplicate Posts helpful, consider donating to support ongoing development and maintenance. Your contributions are greatly appreciated!
+
+[![Donate](https://www.example.com/donate-button.png)](https://www.example.com/donate)
+
+Thank you for choosing Quick Duplicate Posts! We hope this plugin enhances your WordPress content creation experience.
