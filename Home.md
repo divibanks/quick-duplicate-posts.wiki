@@ -26,8 +26,6 @@ Explore our comprehensive [Documentation](https://github.com/wpcorner/quick-dupl
 
 ## Donation:
 
-If you find Quick Duplicate Posts helpful, consider donating to support ongoing development and maintenance. Your contributions are greatly appreciated!
-
-[![Donate](https://www.example.com/donate-button.png)](https://www.example.com/donate)
+If you find Quick Duplicate Posts helpful, [consider donating to support ongoing development and maintenance](https://github.com/sponsors/lumumbapl). Your contributions are greatly appreciated!
 
 Thank you for choosing Quick Duplicate Posts! We hope this plugin enhances your WordPress content creation experience.
